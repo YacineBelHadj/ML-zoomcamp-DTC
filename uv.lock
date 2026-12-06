@@ -1134,6 +1134,7 @@ name = "ml-zoomcamp-dtc"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
+    { name = "ipython" },
     { name = "jupyter" },
     { name = "numpy" },
     { name = "pandas" },
@@ -1144,6 +1145,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
+    { name = "ipython", specifier = ">=9.17.1" },
     { name = "jupyter", specifier = ">=1.1.1" },
     { name = "numpy", specifier = ">=2.5.3" },
     { name = "pandas", specifier = ">=3.0.6" },
